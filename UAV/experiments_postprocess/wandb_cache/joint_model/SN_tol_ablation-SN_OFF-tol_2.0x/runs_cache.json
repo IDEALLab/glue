@@ -1,0 +1,682 @@
+[
+  {
+    "id": "a11l0n73",
+    "name": "vocal-river-34",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 43,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "a11l0n73"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v23"
+      }
+    ]
+  },
+  {
+    "id": "f4ewloqk",
+    "name": "cosmic-sponge-33",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 42,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "f4ewloqk"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v15"
+      }
+    ]
+  },
+  {
+    "id": "6swsfqqp",
+    "name": "charmed-thunder-42",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 44,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "6swsfqqp"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v18"
+      }
+    ]
+  },
+  {
+    "id": "560uqoao",
+    "name": "fallen-durian-115",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 45,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "560uqoao"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v107"
+      }
+    ]
+  },
+  {
+    "id": "eqk9leh3",
+    "name": "fresh-salad-117",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 46,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "eqk9leh3"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v106"
+      }
+    ]
+  },
+  {
+    "id": "pokg86iu",
+    "name": "celestial-dawn-116",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 47,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "pokg86iu"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v110"
+      }
+    ]
+  },
+  {
+    "id": "k4e2zshk",
+    "name": "hopeful-voice-118",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 48,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "k4e2zshk"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v108"
+      }
+    ]
+  },
+  {
+    "id": "2ygnrre0",
+    "name": "prime-shadow-119",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 49,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "2ygnrre0"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v109"
+      }
+    ]
+  },
+  {
+    "id": "e1i4rc7u",
+    "name": "dutiful-universe-121",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 51,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "e1i4rc7u"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v112"
+      }
+    ]
+  },
+  {
+    "id": "ni7g5fds",
+    "name": "sparkling-eon-122",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 50,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 5,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0.05,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "eq_tol_multiplier": 2,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0.1,
+        "\u03bb_internals_DPP_start": 0.1,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": true,
+        "dedicated_equality_constraint_optimizer": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "SN_vs_tolerance_ablation",
+      "ni7g5fds"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v122"
+      }
+    ]
+  }
+]

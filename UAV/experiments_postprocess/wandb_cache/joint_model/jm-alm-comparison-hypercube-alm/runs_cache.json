@@ -1,0 +1,179 @@
+[
+  {
+    "id": "0h395hcu",
+    "name": "sleek-vortex-806",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 1,
+        "\u03bb_mi": 0,
+        "epochs": 3000,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "batch_size": 1296,
+        "sample_mode": "latin_hypercube",
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.1,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "\u03bb_internals_DPP": 0.1,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "0h395hcu"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v638"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0h395hcu-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "gv6iidzj",
+    "name": "super-pine-808",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 3,
+        "\u03bb_mi": 0,
+        "epochs": 3000,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "batch_size": 1296,
+        "sample_mode": "latin_hypercube",
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.1,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "\u03bb_internals_DPP": 0.1,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "gv6iidzj"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v637"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-gv6iidzj-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "knh31vkg",
+    "name": "dazzling-fire-807",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 2,
+        "\u03bb_mi": 0,
+        "epochs": 3000,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "batch_size": 1296,
+        "sample_mode": "latin_hypercube",
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.1,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "\u03bb_internals_DPP": 0.1,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "knh31vkg"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v639"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-knh31vkg-history:v0"
+      }
+    ]
+  }
+]

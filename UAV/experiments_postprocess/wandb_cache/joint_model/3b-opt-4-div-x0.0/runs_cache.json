@@ -1,0 +1,678 @@
+[
+  {
+    "id": "1v2u6aeq",
+    "name": "lucky-glitter-2216",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 3,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "1v2u6aeq"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1692"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-1v2u6aeq-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "9ak0mz8v",
+    "name": "jolly-sky-2216",
+    "state": "crashed",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 1,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "9ak0mz8v"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-9ak0mz8v-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "sp63kmgd",
+    "name": "curious-sponge-2216",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 2,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "sp63kmgd"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1690"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-sp63kmgd-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "9iwb9dcf",
+    "name": "firm-puddle-2219",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 10,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "9iwb9dcf"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1691"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-9iwb9dcf-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "m9n8sqhd",
+    "name": "balmy-bee-2219",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 9,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "m9n8sqhd"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1695"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-m9n8sqhd-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "htmxhyld",
+    "name": "vital-smoke-2221",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 5,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "htmxhyld"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1694"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-htmxhyld-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "pl4z3rs6",
+    "name": "sandy-terrain-2221",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 4,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "pl4z3rs6"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1693"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-pl4z3rs6-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "414ppy3w",
+    "name": "winter-water-2223",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 6,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "414ppy3w"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1697"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-414ppy3w-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "uca6c3wb",
+    "name": "silvery-smoke-2225",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 8,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "uca6c3wb"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1698"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-uca6c3wb-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "wqahbehg",
+    "name": "vivid-resonance-2224",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 7,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.5,
+        "V_const": 20,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 1000,
+        "case_name": "case_3_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "pooled_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 4,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 60,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.014999999664723871,
+          0.004999999888241291,
+          0.029999999329447743
+        ],
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "wqahbehg"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v1696"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-wqahbehg-history:v0"
+      }
+    ]
+  }
+]

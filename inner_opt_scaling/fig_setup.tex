@@ -1,0 +1,72 @@
+% Setup diagram for the inner-optimizer scaling experiment (Appendix G).
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{sansmath}
+\sansmath
+\usetikzlibrary{arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\small,
+  line width=0.5pt,
+  box/.style ={draw, fill=white, align=center, inner sep=4pt,
+               minimum height=0.80cm},
+  ar/.style  ={-{Latex[length=1.7mm,width=1.3mm]}},
+]
+
+%% ----------------------------------------------------------- trunk
+\node (zeta) at (0,2.35) {$\zeta$};
+\node[box, minimum width=2.05cm] (trunk) at (1.80,2.35) {Trunk MLP};
+\draw[ar] (zeta) -- (trunk.west);
+
+\node[box, minimum width=2.10cm] (latent) at (4.70,3.80) {Latent head};
+\node[box, minimum width=2.10cm] (slack)  at (4.70,0.90) {Slack head};
+\draw (trunk.east) -- (3.20,2.35);
+\draw[ar] (3.20,2.35) |- (latent.west);
+\draw[ar] (3.20,2.35) |- (slack.west);
+
+%% ------------------------------------------------- design lane (top)
+\node (z) at (6.60,3.80) {$z$};
+\node[box, minimum width=1.95cm] (S) at (8.30,3.80) {$S$ (frozen)};
+\node (y) at (10.20,3.80) {$y$};
+\node[box, anchor=east, minimum width=2.00cm] (loss) at (13.10,3.80)
+  {objective\\ DPP diversity\\ $2$ inequalities};
+\draw[ar] (latent.east) -- (z.west);
+\draw[ar] (z.east) -- (S.west);
+\draw[ar] (S.east) -- (y.west);
+\draw[ar] (y.east) -- (loss.west);
+
+%% ------------------------------------------------ slack lane (bottom)
+% A as an m x p sparsity pattern: 4 rows, 3 columns, 2 nonzeros per row,
+% so every column (slack) is read by several rows (constraints).
+\draw (7.79,0.22) rectangle (8.81,1.58);
+\foreach \cx/\ry in {7.96/1.41, 8.30/1.41, 7.96/1.07, 8.64/1.07,
+                     8.30/0.73, 8.64/0.73, 7.96/0.39, 8.30/0.39}{
+  \fill (\cx-0.105,\ry-0.105) rectangle (\cx+0.105,\ry+0.105);
+}
+\node[anchor=south] at (8.30,1.66) {$A$};
+
+\node[box, anchor=east, minimum width=3.75cm] (con) at (13.10,0.90)
+  {$m{=}4$ constraints\\ $h_j=(As)_j-\phi_j(y)=0$};
+
+\draw[ar] (slack.east) -- (7.79,0.90);
+\node[anchor=south, align=center] at (6.77,1.04) {$s$: $p{=}3$\\ slack dofs};
+\draw[ar] (8.81,0.90) -- (con.west);
+\draw[ar] (10.20,3.60) -- (10.20,1.375);
+
+%% ------------------------------------------------- stop-gradients
+% "//" tick on a forward edge = stop-gradient: equality-constraint gradients
+% reach only the slack head, never the trunk / design path.
+% (1) on the trunk -> slack-head connection (vertical run at x=3.20)
+\draw (3.09,1.51) -- (3.31,1.73)  (3.09,1.35) -- (3.31,1.57);
+\node[anchor=west, inner sep=1.5pt] at (3.33,1.54) {\scriptsize stop-grad};
+% (2) on the y -> constraints edge (vertical run at x=10.20)
+\draw (10.09,2.48) -- (10.31,2.70)  (10.09,2.32) -- (10.31,2.54);
+\node[anchor=west, inner sep=1.5pt] at (10.33,2.51) {\scriptsize stop-grad};
+
+\end{tikzpicture}
+\end{document}

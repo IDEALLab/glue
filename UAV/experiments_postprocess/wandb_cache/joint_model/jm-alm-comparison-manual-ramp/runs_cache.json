@@ -1,0 +1,179 @@
+[
+  {
+    "id": "i8tkbkkh",
+    "name": "floral-music-797",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 1,
+        "\u03bb_mi": 0,
+        "epochs": 3000,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "batch_size": 1296,
+        "sample_mode": "latin_hypercube",
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "manual",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.1,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "\u03bb_internals_DPP": 0.1,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "i8tkbkkh"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v631"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-i8tkbkkh-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "nste213q",
+    "name": "driven-shape-798",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 2,
+        "\u03bb_mi": 0,
+        "epochs": 3000,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "batch_size": 1296,
+        "sample_mode": "latin_hypercube",
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "manual",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.1,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "\u03bb_internals_DPP": 0.1,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "nste213q"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v635"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-nste213q-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "p7tm4uxv",
+    "name": "fanciful-butterfly-804",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 3,
+        "\u03bb_mi": 0,
+        "epochs": 3000,
+        "\u03bb_DPP": 0.05,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "batch_size": 1296,
+        "sample_mode": "latin_hypercube",
+        "\u03bb_wing_DPP": 0.05,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "manual",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.1,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "\u03bb_internals_DPP": 0.1,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "gen_ai_opti_uav",
+      "p7tm4uxv"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v636"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-p7tm4uxv-history:v0"
+      }
+    ]
+  }
+]

@@ -1,0 +1,702 @@
+[
+  {
+    "id": "3umd5g7o",
+    "name": "autumn-snowflake-61",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 101,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "3umd5g7o"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v42"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v42"
+      },
+      {
+        "type": "model",
+        "name": "model:v39"
+      }
+    ]
+  },
+  {
+    "id": "ahq0bwrq",
+    "name": "swept-sun-62",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 102,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "ahq0bwrq"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v43"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v43"
+      },
+      {
+        "type": "model",
+        "name": "model:v40"
+      }
+    ]
+  },
+  {
+    "id": "fj8yyoek",
+    "name": "good-energy-63",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 103,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "fj8yyoek"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v44"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v44"
+      },
+      {
+        "type": "model",
+        "name": "model:v41"
+      }
+    ]
+  },
+  {
+    "id": "tmkssnlk",
+    "name": "lively-oath-148",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 104,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "tmkssnlk"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v102"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v102"
+      },
+      {
+        "type": "model",
+        "name": "model:v99"
+      }
+    ]
+  },
+  {
+    "id": "fdt0ya2t",
+    "name": "royal-paper-149",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 105,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "fdt0ya2t"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v104"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v104"
+      },
+      {
+        "type": "model",
+        "name": "model:v101"
+      }
+    ]
+  },
+  {
+    "id": "jrqsl24k",
+    "name": "rural-jazz-150",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 106,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "jrqsl24k"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v103"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v103"
+      },
+      {
+        "type": "model",
+        "name": "model:v100"
+      }
+    ]
+  },
+  {
+    "id": "ygm47v8y",
+    "name": "copper-cloud-151",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 107,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "ygm47v8y"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v105"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v105"
+      },
+      {
+        "type": "model",
+        "name": "model:v102"
+      }
+    ]
+  },
+  {
+    "id": "inxrhopn",
+    "name": "trim-snowball-152",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 108,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "inxrhopn"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v106"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v106"
+      },
+      {
+        "type": "model",
+        "name": "model:v103"
+      }
+    ]
+  },
+  {
+    "id": "bkab0sg7",
+    "name": "clean-wave-153",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 109,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "bkab0sg7"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v108"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v108"
+      },
+      {
+        "type": "model",
+        "name": "model:v105"
+      }
+    ]
+  },
+  {
+    "id": "8v22sq92",
+    "name": "still-galaxy-154",
+    "state": "finished",
+    "config": [
+      {
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 110,
+        "wandb": true,
+        "epochs": 500,
+        "eps_end": 0.02,
+        "ot_mode": "sinkhorn",
+        "profile": true,
+        "data_dim": 23,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "eps_start": 0.1,
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 620,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "OT_GAN",
+        "noise_mode": "uniform",
+        "noise_scale": 0.058,
+        "wandb_group": "case-1b-80",
+        "augment_data": true,
+        "d_logits_dim": 1,
+        "latent_scale": 3.5,
+        "condition_dim": 6,
+        "eps_annealing": "cosine",
+        "max_chunk_size": 1024,
+        "data_percentage": 80,
+        "hidden_layers_D": 12,
+        "hidden_layers_G": 12,
+        "profile_duration": 1,
+        "subsampling_mode": "random",
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "negative_data_required": false,
+        "sample_batch_size_factor": 5
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "SOTA_model_OT_GAN",
+      "8v22sq92"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v107"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v107"
+      },
+      {
+        "type": "model",
+        "name": "model:v104"
+      }
+    ]
+  }
+]

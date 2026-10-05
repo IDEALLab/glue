@@ -1,0 +1,337 @@
+[
+  {
+    "id": "xwankdsy",
+    "name": "crisp-silence-1268",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 1,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0.4,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": false,
+        "dedicated_equality_constraint_optimizer": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "III_Data_Free",
+      "xwankdsy"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v670"
+      }
+    ]
+  },
+  {
+    "id": "gl5j3sd7",
+    "name": "electric-feather-1269",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 2,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0.4,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": false,
+        "dedicated_equality_constraint_optimizer": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "III_Data_Free",
+      "gl5j3sd7"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v671"
+      }
+    ]
+  },
+  {
+    "id": "y2sqy365",
+    "name": "winter-sun-1270",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 3,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0.4,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": false,
+        "dedicated_equality_constraint_optimizer": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "III_Data_Free",
+      "y2sqy365"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v672"
+      }
+    ]
+  },
+  {
+    "id": "6gjhib4j",
+    "name": "unique-vortex-1271",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 4,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0.4,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": false,
+        "dedicated_equality_constraint_optimizer": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "III_Data_Free",
+      "6gjhib4j"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v673"
+      }
+    ]
+  },
+  {
+    "id": "99gpmlh8",
+    "name": "peachy-deluge-1272",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 5,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 4,
+        "\u03bb_DPP": 0.4,
+        "\u03c3_DPP": 0.5,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/c_cap": 500,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0,
+        "batch_size": 1296,
+        "dpp_method": "x",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 0,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.999,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "\u03bb_performance": 0.1,
+        "\u03bb_fuselage_DPP": 0,
+        "cargo_mass_const": 150,
+        "profile_duration": 5,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "no_constraint_smoothing": false,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "no_eq_constraint_tolerancing": false,
+        "no_fuselage_spectral_normalization": false,
+        "dedicated_equality_constraint_optimizer": true
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "III_Data_Free",
+      "99gpmlh8"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "coordination_model:v674"
+      }
+    ]
+  }
+]

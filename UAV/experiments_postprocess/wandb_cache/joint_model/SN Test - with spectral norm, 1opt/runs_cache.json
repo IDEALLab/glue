@@ -1,0 +1,662 @@
+[
+  {
+    "id": "f9fkz4ay",
+    "name": "lyric-surf-365",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 6,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "f9fkz4ay"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v240"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-f9fkz4ay-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "qw6vz3hc",
+    "name": "different-sound-366",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 5,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "qw6vz3hc"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v238"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-qw6vz3hc-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "lfwli2ef",
+    "name": "sleek-river-368",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 1,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "lfwli2ef"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v242"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-lfwli2ef-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "lh0r9a03",
+    "name": "hardy-armadillo-369",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 4,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "lh0r9a03"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v241"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-lh0r9a03-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "lwpo3wjm",
+    "name": "solar-hill-371",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 3,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "lwpo3wjm"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v237"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-lwpo3wjm-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "el52ovgc",
+    "name": "stoic-sunset-374",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 9,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "el52ovgc"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v252"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-el52ovgc-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "tju5sl3y",
+    "name": "ethereal-pyramid-373",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 10,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "tju5sl3y"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v239"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-tju5sl3y-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "icpmp0du",
+    "name": "splendid-star-405",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 2,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "icpmp0du"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v275"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-icpmp0du-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "n9h6auua",
+    "name": "happy-meadow-406",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 8,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "n9h6auua"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v276"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-n9h6auua-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "0wbpq0j0",
+    "name": "spring-lake-407",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 0.001,
+        "seed": 7,
+        "\u03bb_mi": 0,
+        "epochs": 2500,
+        "zj_dim": 2,
+        "\u03bb_DPP": 0,
+        "\u03c3_DPP": 0.3,
+        "V_const": 35,
+        "alm/eps": 1e-08,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alm/alpha": 0.9,
+        "alm/gamma": 0.005,
+        "alt_const": 2000,
+        "case_name": "case_1_b",
+        "\u03bb_mi_end": 0.2,
+        "batch_size": 1296,
+        "dpp_method": "z_individual",
+        "sample_mode": "latin_hypercube",
+        "\u03bb_mi_start": 8,
+        "\u03bb_wing_DPP": 0,
+        "exp_lr_decay": 0.9985,
+        "weights_mode": "hypercube_ALM",
+        "profile_flops": false,
+        "estimate_flops": true,
+        "\u03bb_performance": 0.25,
+        "\u03bb_fuselage_DPP": 0.2,
+        "cargo_mass_const": 150,
+        "\u03bb_adequate_lift": 10,
+        "alm/warmup_epochs": 500,
+        "grad_max_magnitude": 20,
+        "\u03bb_internals_DPP_end": 0,
+        "\u03bb_internals_DPP_start": 0,
+        "volume_requirements_const": [
+          0.04500000178813934,
+          0.014999999664723871,
+          0.029999999329447743
+        ],
+        "train_joint_on_opti_case_only": true,
+        "no_fuselage_spectral_normalization": false
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "JM+Ablation+Study",
+      "0wbpq0j0"
+    ],
+    "artifacts": [
+      {
+        "type": "model",
+        "name": "joint_model:v277"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0wbpq0j0-history:v0"
+      }
+    ]
+  }
+]

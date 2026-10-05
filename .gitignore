@@ -1,0 +1,44 @@
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# Ignore all .tar files (pretrained large models)
+*.tar
+UAV/**/__pycache__
+UAV/I_alm_gd/runs
+UAV/interactive/wandb_models
+coordination_model.pth
+UAV/III_train_DF_coordination/plotting_and_analysis/video
+UAV/experiments_postprocess/figures/grid_plots
+wandb
+cluster/config.env
+UAV/experiments_postprocess/wandb_cache/joint_model/1b-test*
+
+# Local credentials and OS/editor files
+config.env
+.DS_Store
+.vscode/

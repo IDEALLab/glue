@@ -1,0 +1,34 @@
+# using python 3.11.
+
+# core numeric + ML
+numpy==2.3.1
+scipy==1.16.0
+scikit-learn==1.7.1
+
+# deep-learning frameworks
+torch>=2.6.0
+torchvision
+botorch>=0.14.0
+gpytorch==1.14
+geomloss==0.2.6   # used for optimal transport loss
+
+# hyperparameter optimization
+ax-platform==1.1.0
+
+# plotting / visualization
+matplotlib==3.10.3
+tqdm==4.67.1
+imageio[ffmpeg]==2.37.0
+snakeviz==2.2.2
+seaborn==0.13.2
+adjustText==1.3.0
+
+# logging + data handling
+wandb==0.21.0
+pandas==2.3.1
+openpyxl==3.1.5
+psutil==7.0.0
+pynvml==12.0.0
+python-dotenv==1.0.0  # for loading .env files
+requests>=2.31.0  # for downloading models
+huggingface_hub>=0.20.0  # for downloading/uploading models from Hugging Face

@@ -1,0 +1,772 @@
+[
+  {
+    "id": "nhjcwl0x",
+    "name": "eternal-sound-197",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 101,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "nhjcwl0x"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v142"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v142"
+      },
+      {
+        "type": "model",
+        "name": "model:v139"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-nhjcwl0x-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "9n8cq0xe",
+    "name": "noble-sun-198",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 102,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "9n8cq0xe"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v141"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v141"
+      },
+      {
+        "type": "model",
+        "name": "model:v138"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-9n8cq0xe-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "fisiwb7y",
+    "name": "dry-cloud-200",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 103,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "fisiwb7y"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v143"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v143"
+      },
+      {
+        "type": "model",
+        "name": "model:v140"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-fisiwb7y-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "zti91q44",
+    "name": "polar-universe-201",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 104,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "zti91q44"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v145"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v145"
+      },
+      {
+        "type": "model",
+        "name": "model:v142"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-zti91q44-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "60d3jugb",
+    "name": "brisk-morning-202",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 105,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "60d3jugb"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v144"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v144"
+      },
+      {
+        "type": "model",
+        "name": "model:v141"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-60d3jugb-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "kig3tqp8",
+    "name": "robust-galaxy-203",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 106,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "kig3tqp8"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v146"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v146"
+      },
+      {
+        "type": "model",
+        "name": "model:v143"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-kig3tqp8-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "48gcsw1k",
+    "name": "earnest-wildflower-204",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 107,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "48gcsw1k"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v147"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v147"
+      },
+      {
+        "type": "model",
+        "name": "model:v144"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-48gcsw1k-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "8hkj0rne",
+    "name": "stellar-totem-205",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 109,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "8hkj0rne"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v149"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v149"
+      },
+      {
+        "type": "model",
+        "name": "model:v146"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-8hkj0rne-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "n525feh5",
+    "name": "prime-capybara-206",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 108,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "n525feh5"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v150"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v150"
+      },
+      {
+        "type": "model",
+        "name": "model:v147"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-n525feh5-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "4diaqt1g",
+    "name": "stellar-rain-207",
+    "state": "finished",
+    "config": [
+      {
+        "lr": 4.5e-05,
+        "lr_D": null,
+        "lr_G": null,
+        "seed": 110,
+        "wandb": true,
+        "epochs": 500,
+        "profile": true,
+        "data_dim": 23,
+        "ema_rate": 0.999,
+        "run_name": null,
+        "alm_group": "case-1b",
+        "case_name": "case_1_b",
+        "kl_weight": null,
+        "wandb_dir": "/cluster/scratch/taebersold/wandb/sota_models",
+        "batch_size": 1024,
+        "hidden_dim": 512,
+        "lambda_cls": null,
+        "lambda_div": null,
+        "latent_dim": 4,
+        "model_type": "DDPM",
+        "n_resblocks": 12,
+        "noise_scale": 0.1475,
+        "wandb_group": "wide-res-case-1b-100",
+        "architecture": "deep-mlp",
+        "augment_data": true,
+        "forward_mode": "DDPM",
+        "time_emb_dim": 128,
+        "condition_dim": 6,
+        "forward_steps": 1000,
+        "hidden_layers": 12,
+        "refresh_cache": false,
+        "max_chunk_size": 1024,
+        "skip_bxi_flops": false,
+        "data_percentage": 100,
+        "profile_duration": 1,
+        "subsampling_mode": null,
+        "wandb_project_alm": "ALM-GD",
+        "training_condition": "fixed",
+        "profile_start_epoch": 100,
+        "artifact_download_dir": "/cluster/scratch/taebersold/wandb_downloads",
+        "negative_data_required": false,
+        "sample_batch_size_factor": 10,
+        "resblock_width_multiplier": 2
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "glue-coordination",
+      "II_DDPM",
+      "4diaqt1g"
+    ],
+    "artifacts": [
+      {
+        "type": "norm_stats",
+        "name": "norm_stats:v148"
+      },
+      {
+        "type": "model_config",
+        "name": "model_config:v148"
+      },
+      {
+        "type": "model",
+        "name": "model:v145"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-4diaqt1g-history:v0"
+      }
+    ]
+  }
+]

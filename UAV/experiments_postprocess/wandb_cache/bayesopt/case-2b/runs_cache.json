@@ -1,0 +1,7382 @@
+[
+  {
+    "id": "07u55wrp",
+    "name": "stellar-wave-724",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 5,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "07u55wrp"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_07u55wrp_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-07u55wrp-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "5tgz31yp",
+    "name": "iconic-moon-726",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 7,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "5tgz31yp"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_5tgz31yp_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-5tgz31yp-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "7788qwy3",
+    "name": "clear-brook-719",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 13,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "7788qwy3"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_7788qwy3_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-7788qwy3-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "cwvx33l4",
+    "name": "deft-spaceship-722",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 9,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "cwvx33l4"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_cwvx33l4_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-cwvx33l4-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "r2fx3amz",
+    "name": "wandering-donkey-722",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 1,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "r2fx3amz"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_r2fx3amz_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "vy10jjp6",
+    "name": "dashing-morning-724",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 6,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "vy10jjp6"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_vy10jjp6_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "yvnm8yjv",
+    "name": "iconic-morning-719",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 10,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "yvnm8yjv"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_yvnm8yjv_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "6heytpbu",
+    "name": "playful-sunset-742",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 4,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "6heytpbu"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_6heytpbu_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-6heytpbu-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "vx8yg2g2",
+    "name": "stellar-fog-743",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 3,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "vx8yg2g2"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_vx8yg2g2_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ccyx10ye",
+    "name": "pious-wildflower-744",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 11,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ccyx10ye"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ccyx10ye_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-ccyx10ye-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "y2x5l6d2",
+    "name": "celestial-sky-746",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 2,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "y2x5l6d2"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_y2x5l6d2_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zpovz8sy",
+    "name": "sparkling-lake-745",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 12,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zpovz8sy"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zpovz8sy_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "6bf7vq7a",
+    "name": "lunar-moon-748",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 20,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "6bf7vq7a"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_6bf7vq7a_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-6bf7vq7a-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "7ct7mni0",
+    "name": "true-leaf-747",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 16,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "7ct7mni0"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_7ct7mni0_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-7ct7mni0-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "d1alx1k0",
+    "name": "noble-plasma-748",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 19,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "d1alx1k0"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_d1alx1k0_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-d1alx1k0-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "eq3x42vf",
+    "name": "fresh-universe-748",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 22,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "eq3x42vf"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-eq3x42vf-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_eq3x42vf_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "f7em0bv2",
+    "name": "logical-energy-753",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 21,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "f7em0bv2"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-f7em0bv2-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_f7em0bv2_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "kgrylou1",
+    "name": "logical-frost-748",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 18,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "kgrylou1"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_kgrylou1_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "scy6qpq3",
+    "name": "feasible-butterfly-752",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 15,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "scy6qpq3"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_scy6qpq3_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "tc4gwygo",
+    "name": "true-dragon-748",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 23,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "tc4gwygo"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_tc4gwygo_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "xt93nyhk",
+    "name": "rare-galaxy-748",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 17,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "xt93nyhk"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_xt93nyhk_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "jfnvixb6",
+    "name": "glad-microwave-756",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 14,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "jfnvixb6"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-jfnvixb6-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_jfnvixb6_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "xudw15q3",
+    "name": "vibrant-wind-757",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 8,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "xudw15q3"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_xudw15q3_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "727nlfsx",
+    "name": "dutiful-frog-758",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 24,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "727nlfsx"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_727nlfsx_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-727nlfsx-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "qbnmiy7k",
+    "name": "comic-armadillo-758",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 25,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "qbnmiy7k"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_qbnmiy7k_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "23i3avsh",
+    "name": "cerulean-music-760",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 38,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "23i3avsh"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_23i3avsh_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-23i3avsh-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "2xvpdqcg",
+    "name": "misty-surf-763",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 30,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "2xvpdqcg"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_2xvpdqcg_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-2xvpdqcg-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "4168ajbq",
+    "name": "magic-armadillo-763",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 36,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "4168ajbq"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_4168ajbq_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-4168ajbq-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "bwr2vsun",
+    "name": "sunny-flower-767",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 27,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "bwr2vsun"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_bwr2vsun_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-bwr2vsun-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "cng2ay2h",
+    "name": "devout-lake-762",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 34,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "cng2ay2h"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_cng2ay2h_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-cng2ay2h-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "mvdwefmi",
+    "name": "avid-smoke-765",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 29,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "mvdwefmi"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_mvdwefmi_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "vuh30p43",
+    "name": "misty-planet-761",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 32,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "vuh30p43"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_vuh30p43_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zqt1hz89",
+    "name": "dutiful-gorge-764",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 33,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zqt1hz89"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zqt1hz89_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "44arl502",
+    "name": "whole-wave-770",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 37,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "44arl502"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_44arl502_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-44arl502-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "5oao0vl4",
+    "name": "skilled-valley-771",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 26,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "5oao0vl4"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_5oao0vl4_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-5oao0vl4-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "7sbbqaua",
+    "name": "devoted-surf-768",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 31,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "7sbbqaua"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_7sbbqaua_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-7sbbqaua-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "tpo5xul9",
+    "name": "quiet-firefly-769",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 35,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "tpo5xul9"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_tpo5xul9_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "rwzt9ugl",
+    "name": "graceful-terrain-772",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 28,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "rwzt9ugl"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_rwzt9ugl_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "4dgy1jcd",
+    "name": "celestial-sea-783",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 50,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "4dgy1jcd"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_4dgy1jcd_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-4dgy1jcd-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "9ei5ueyu",
+    "name": "cerulean-eon-777",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 39,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "9ei5ueyu"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_9ei5ueyu_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-9ei5ueyu-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "aszg8voj",
+    "name": "clear-cloud-780",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 48,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "aszg8voj"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_aszg8voj_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-aszg8voj-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "ee7gzw45",
+    "name": "morning-cherry-773",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 41,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ee7gzw45"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ee7gzw45_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "foynv84r",
+    "name": "morning-hill-774",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 43,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "foynv84r"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-foynv84r-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_foynv84r_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "glzztx3i",
+    "name": "feasible-vortex-777",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 40,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "glzztx3i"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_glzztx3i_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "j8e9qxpi",
+    "name": "leafy-pond-775",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 47,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "j8e9qxpi"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-j8e9qxpi-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_j8e9qxpi_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "jmon5bur",
+    "name": "restful-snowball-775",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 45,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "jmon5bur"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-jmon5bur-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_jmon5bur_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "oelr4qj5",
+    "name": "robust-capybara-780",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 44,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "oelr4qj5"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_oelr4qj5_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "un8xlnf6",
+    "name": "sparkling-butterfly-774",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 49,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "un8xlnf6"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_un8xlnf6_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "j3zpc4e3",
+    "name": "deft-morning-782",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 42,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "j3zpc4e3"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-j3zpc4e3-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_j3zpc4e3_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "p3udsga8",
+    "name": "fresh-durian-785",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 73,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "p3udsga8"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_p3udsga8_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zhysoq7x",
+    "name": "trim-snowflake-784",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 46,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zhysoq7x"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zhysoq7x_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "c5eyh8vk",
+    "name": "restful-eon-787",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 75,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "c5eyh8vk"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_c5eyh8vk_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-c5eyh8vk-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "dvg0ta43",
+    "name": "still-salad-786",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 74,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "dvg0ta43"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-dvg0ta43-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_dvg0ta43_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "0cqye4su",
+    "name": "ruby-energy-797",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 58,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "0cqye4su"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_0cqye4su_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0cqye4su-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "21nide4o",
+    "name": "vague-paper-788",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 71,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "21nide4o"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_21nide4o_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-21nide4o-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "ahmxa81v",
+    "name": "different-lake-796",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 67,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ahmxa81v"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ahmxa81v_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-ahmxa81v-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "b3ymkib5",
+    "name": "magic-glade-797",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 51,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "b3ymkib5"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_b3ymkib5_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-b3ymkib5-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "gkjzxt3p",
+    "name": "chocolate-snowball-799",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 59,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "gkjzxt3p"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-gkjzxt3p-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_gkjzxt3p_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "heoeh7tc",
+    "name": "radiant-durian-793",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 56,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "heoeh7tc"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-heoeh7tc-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_heoeh7tc_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "iyl1o0eu",
+    "name": "clear-dream-808",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 55,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "iyl1o0eu"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-iyl1o0eu-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_iyl1o0eu_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "jom1ikvd",
+    "name": "driven-sky-808",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 63,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "jom1ikvd"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-jom1ikvd-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_jom1ikvd_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "k8s06f0t",
+    "name": "sleek-bird-789",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 66,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "k8s06f0t"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_k8s06f0t_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "kt24d3tj",
+    "name": "faithful-paper-796",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 64,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "kt24d3tj"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_kt24d3tj_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "o8fkk4li",
+    "name": "pious-mountain-797",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 70,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "o8fkk4li"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_o8fkk4li_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "oebp18r7",
+    "name": "radiant-dream-792",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 57,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "oebp18r7"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_oebp18r7_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "q9mhajob",
+    "name": "clean-dew-797",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 61,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "q9mhajob"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_q9mhajob_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "qfmq74fy",
+    "name": "celestial-snowflake-791",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 60,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "qfmq74fy"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_qfmq74fy_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "rhwpgw3l",
+    "name": "avid-pond-789",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 68,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "rhwpgw3l"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_rhwpgw3l_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "skovcj6r",
+    "name": "tough-gorge-793",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 69,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "skovcj6r"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_skovcj6r_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "sv1j7mue",
+    "name": "amber-forest-804",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 54,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "sv1j7mue"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_sv1j7mue_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "v6p76m4b",
+    "name": "rosy-sun-792",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 62,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "v6p76m4b"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_v6p76m4b_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "w18k8vkq",
+    "name": "charmed-dust-796",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 65,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "w18k8vkq"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_w18k8vkq_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "x2bkf354",
+    "name": "laced-capybara-799",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 53,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "x2bkf354"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_x2bkf354_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ylq4g8hv",
+    "name": "charmed-flower-797",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 52,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ylq4g8hv"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ylq4g8hv_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "yx5w3yjt",
+    "name": "pleasant-waterfall-797",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 72,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "yx5w3yjt"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_yx5w3yjt_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "2jp6guy9",
+    "name": "solar-bush-814",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 83,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "2jp6guy9"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_2jp6guy9_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-2jp6guy9-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "8dcddvh5",
+    "name": "easy-silence-815",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 85,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "8dcddvh5"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_8dcddvh5_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-8dcddvh5-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "bbi99bbp",
+    "name": "confused-resonance-814",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 86,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "bbi99bbp"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_bbi99bbp_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-bbi99bbp-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "gf8iwymn",
+    "name": "rich-surf-816",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 84,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "gf8iwymn"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-gf8iwymn-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_gf8iwymn_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "h2ugsgdz",
+    "name": "winter-pine-810",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 79,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "h2ugsgdz"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-h2ugsgdz-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_h2ugsgdz_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "hbsyogy9",
+    "name": "elated-universe-810",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 80,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "hbsyogy9"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-hbsyogy9-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_hbsyogy9_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "iiku9sm4",
+    "name": "likely-thunder-813",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 82,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "iiku9sm4"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-iiku9sm4-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_iiku9sm4_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "jz4jwvzz",
+    "name": "lively-paper-810",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 81,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "jz4jwvzz"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_jz4jwvzz_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "3zgzt57q",
+    "name": "ruby-firebrand-818",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 87,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "3zgzt57q"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_3zgzt57q_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-3zgzt57q-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "49we7fpw",
+    "name": "playful-bee-819",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 99,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "49we7fpw"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_49we7fpw_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-49we7fpw-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "5yeapuwr",
+    "name": "major-meadow-824",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 98,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "5yeapuwr"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_5yeapuwr_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-5yeapuwr-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "b5q49ou0",
+    "name": "brisk-frog-821",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 89,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "b5q49ou0"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_b5q49ou0_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-b5q49ou0-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "ble0lyyj",
+    "name": "fragrant-valley-821",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 96,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ble0lyyj"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ble0lyyj_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-ble0lyyj-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "c3rwgavi",
+    "name": "pleasant-surf-826",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 91,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "c3rwgavi"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_c3rwgavi_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-c3rwgavi-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "cpvs59li",
+    "name": "youthful-frost-821",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 100,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "cpvs59li"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_cpvs59li_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-cpvs59li-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "gk2y2s52",
+    "name": "comic-grass-826",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 97,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "gk2y2s52"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_gk2y2s52_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "iwwmeprb",
+    "name": "sunny-elevator-829",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 93,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "iwwmeprb"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_iwwmeprb_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "r394ny6y",
+    "name": "morning-cherry-821",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 94,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "r394ny6y"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_r394ny6y_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "w02rr1ug",
+    "name": "crimson-universe-821",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 95,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "w02rr1ug"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_w02rr1ug_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "xrtcpc4s",
+    "name": "sweet-salad-830",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 90,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "xrtcpc4s"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_xrtcpc4s_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zb02xj3y",
+    "name": "true-meadow-819",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 88,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zb02xj3y"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zb02xj3y_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "hdjj6yzv",
+    "name": "wise-jazz-831",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 101,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "hdjj6yzv"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-hdjj6yzv-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_hdjj6yzv_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "12zcjqe3",
+    "name": "radiant-thunder-832",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 102,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "12zcjqe3"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_12zcjqe3_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-12zcjqe3-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "d3ie99kj",
+    "name": "deft-donkey-834",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 78,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "d3ie99kj"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_d3ie99kj_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-d3ie99kj-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "jv9naq3v",
+    "name": "azure-haze-833",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 92,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "jv9naq3v"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_jv9naq3v_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "qyin0gic",
+    "name": "hopeful-sky-834",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 76,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "qyin0gic"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_qyin0gic_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "uhsi6wek",
+    "name": "divine-wind-834",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 77,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "uhsi6wek"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_uhsi6wek_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "b43dxytq",
+    "name": "rosy-bush-837",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 118,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "b43dxytq"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_b43dxytq_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-b43dxytq-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "ql91a3ms",
+    "name": "worldly-firebrand-837",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 122,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ql91a3ms"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ql91a3ms_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "tougglec",
+    "name": "azure-deluge-837",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 121,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "tougglec"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_tougglec_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "x1qz5qf5",
+    "name": "soft-paper-840",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 119,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "x1qz5qf5"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_x1qz5qf5_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zbchcqqk",
+    "name": "stellar-vortex-841",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 120,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zbchcqqk"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zbchcqqk_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ddnt9p8c",
+    "name": "cerulean-capybara-842",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 108,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ddnt9p8c"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ddnt9p8c_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-ddnt9p8c-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "gm3scnez",
+    "name": "neat-spaceship-845",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 104,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "gm3scnez"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-gm3scnez-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_gm3scnez_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "hev4mtuz",
+    "name": "ethereal-haze-843",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 115,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "hev4mtuz"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-hev4mtuz-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_hev4mtuz_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ldh4kf50",
+    "name": "comfy-rain-842",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 107,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ldh4kf50"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ldh4kf50_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "mml27udi",
+    "name": "generous-dew-845",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 116,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "mml27udi"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_mml27udi_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ou0qkqqs",
+    "name": "scarlet-water-845",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 109,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ou0qkqqs"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ou0qkqqs_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ouni0lj0",
+    "name": "drawn-glade-845",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 113,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ouni0lj0"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ouni0lj0_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "s26dqz0t",
+    "name": "floral-blaze-842",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 114,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "s26dqz0t"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_s26dqz0t_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "60a9jyez",
+    "name": "trim-thunder-850",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 112,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "60a9jyez"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_60a9jyez_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-60a9jyez-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "2u6d5o0s",
+    "name": "honest-brook-851",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 111,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "2u6d5o0s"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_2u6d5o0s_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-2u6d5o0s-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "5vlflisx",
+    "name": "icy-shape-852",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 105,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "5vlflisx"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_5vlflisx_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-5vlflisx-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "jf8zw75x",
+    "name": "northern-silence-856",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 117,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "jf8zw75x"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-jf8zw75x-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_jf8zw75x_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ogsjax75",
+    "name": "upbeat-darkness-855",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 106,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ogsjax75"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ogsjax75_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "uuxwn4vi",
+    "name": "feasible-gorge-851",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 110,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "uuxwn4vi"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_uuxwn4vi_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "wdv2p0db",
+    "name": "earnest-firefly-851",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 103,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "wdv2p0db"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_wdv2p0db_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "mqg5r5pa",
+    "name": "soft-cloud-857",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 123,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "mqg5r5pa"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_mqg5r5pa_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "0vjxi6zy",
+    "name": "earthy-fire-862",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 127,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "0vjxi6zy"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_0vjxi6zy_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0vjxi6zy-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "10dc31s4",
+    "name": "robust-bee-859",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 131,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "10dc31s4"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_10dc31s4_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-10dc31s4-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "9lmzwzb3",
+    "name": "revived-frog-859",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 130,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "9lmzwzb3"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_9lmzwzb3_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-9lmzwzb3-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "k5dzx01p",
+    "name": "lemon-shape-862",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 124,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "k5dzx01p"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_k5dzx01p_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "mcorh4xs",
+    "name": "rare-sponge-861",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 125,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "mcorh4xs"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_mcorh4xs_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "nbszp67v",
+    "name": "genial-moon-861",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 129,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "nbszp67v"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_nbszp67v_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "td5o9rt8",
+    "name": "happy-salad-863",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 132,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "td5o9rt8"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_td5o9rt8_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "tu14cq5g",
+    "name": "glad-disco-861",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 126,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "tu14cq5g"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_tu14cq5g_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "v3bxp4vt",
+    "name": "lilac-puddle-858",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 150,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "v3bxp4vt"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_v3bxp4vt_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zctsjiop",
+    "name": "likely-sky-860",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 128,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zctsjiop"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zctsjiop_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "kpw887ae",
+    "name": "dazzling-lake-868",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 152,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "kpw887ae"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_kpw887ae_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "nkog36wv",
+    "name": "bright-shape-869",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 151,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "nkog36wv"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_nkog36wv_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "4qazjqlx",
+    "name": "polished-bird-877",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 171,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "4qazjqlx"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_4qazjqlx_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-4qazjqlx-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "ao4duwd6",
+    "name": "robust-frog-873",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 157,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ao4duwd6"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ao4duwd6_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-ao4duwd6-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "g3kmzuzh",
+    "name": "smooth-sound-877",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 172,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "g3kmzuzh"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-g3kmzuzh-history:v1"
+      },
+      {
+        "type": "results",
+        "name": "run_g3kmzuzh_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "kqqwvr49",
+    "name": "icy-silence-870",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 154,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "kqqwvr49"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_kqqwvr49_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "nlgqtmue",
+    "name": "faithful-durian-877",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 170,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "nlgqtmue"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_nlgqtmue_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ouckmrf2",
+    "name": "apricot-donkey-871",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 155,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ouckmrf2"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ouckmrf2_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "paspt9eo",
+    "name": "jumping-microwave-870",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 153,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "paspt9eo"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_paspt9eo_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "qw41rhcg",
+    "name": "hardy-eon-877",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 169,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "qw41rhcg"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_qw41rhcg_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "tz5ti8kl",
+    "name": "ruby-spaceship-877",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 174,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "tz5ti8kl"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_tz5ti8kl_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "u5hje789",
+    "name": "good-silence-870",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 156,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "u5hje789"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_u5hje789_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "xhcbmff9",
+    "name": "soft-shape-876",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 173,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "xhcbmff9"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_xhcbmff9_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zzw50wx1",
+    "name": "valiant-shadow-873",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 158,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zzw50wx1"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zzw50wx1_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "9mtth4zj",
+    "name": "fragrant-armadillo-883",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 162,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "9mtth4zj"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_9mtth4zj_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-9mtth4zj-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "ibueyrf4",
+    "name": "desert-bush-885",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 163,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ibueyrf4"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-ibueyrf4-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_ibueyrf4_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ns97kp1f",
+    "name": "kind-bird-882",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 175,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ns97kp1f"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ns97kp1f_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "p6c83jyz",
+    "name": "fast-hill-883",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 160,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "p6c83jyz"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_p6c83jyz_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "pr7pyu9p",
+    "name": "mild-leaf-885",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 159,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "pr7pyu9p"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_pr7pyu9p_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ry8g6qxz",
+    "name": "zesty-dust-883",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 164,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ry8g6qxz"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ry8g6qxz_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "yqdrn1fi",
+    "name": "wobbly-firefly-888",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 161,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "yqdrn1fi"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_yqdrn1fi_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "0s31cho3",
+    "name": "absurd-grass-891",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 167,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "0s31cho3"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_0s31cho3_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0s31cho3-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "depwj21q",
+    "name": "prime-gorge-889",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 166,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "depwj21q"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_depwj21q_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-depwj21q-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "yvdvpnjx",
+    "name": "amber-bird-891",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 168,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "yvdvpnjx"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_yvdvpnjx_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zpytc7i2",
+    "name": "soft-galaxy-889",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 165,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zpytc7i2"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zpytc7i2_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "0znzjlnr",
+    "name": "expert-salad-893",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 176,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "0znzjlnr"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_0znzjlnr_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0znzjlnr-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "hlu7lg2e",
+    "name": "whole-firefly-893",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 179,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "hlu7lg2e"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-hlu7lg2e-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_hlu7lg2e_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "rqjnntdd",
+    "name": "cerulean-capybara-893",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 178,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "rqjnntdd"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_rqjnntdd_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "vvhrxa1t",
+    "name": "toasty-wind-895",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 177,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "vvhrxa1t"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_vvhrxa1t_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "2ajnyf8i",
+    "name": "balmy-bush-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 191,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "2ajnyf8i"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_2ajnyf8i_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-2ajnyf8i-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "mzggwj8g",
+    "name": "dark-donkey-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 192,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "mzggwj8g"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_mzggwj8g_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "tlsv7tnl",
+    "name": "laced-fog-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 187,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "tlsv7tnl"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_tlsv7tnl_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "wzsr3lcf",
+    "name": "ancient-planet-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 184,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "wzsr3lcf"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_wzsr3lcf_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "x1yr2hvs",
+    "name": "brisk-water-897",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 189,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "x1yr2hvs"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_x1yr2hvs_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "230f2v34",
+    "name": "smart-violet-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 181,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "230f2v34"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_230f2v34_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-230f2v34-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "2nmbql6p",
+    "name": "wise-monkey-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 182,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "2nmbql6p"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_2nmbql6p_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-2nmbql6p-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "3rb0i6sp",
+    "name": "bumbling-shadow-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 190,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "3rb0i6sp"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_3rb0i6sp_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-3rb0i6sp-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "55s3n2e8",
+    "name": "golden-galaxy-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 185,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "55s3n2e8"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_55s3n2e8_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-55s3n2e8-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "5t7u6qxi",
+    "name": "polar-butterfly-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 194,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "5t7u6qxi"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_5t7u6qxi_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-5t7u6qxi-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "djzh4twt",
+    "name": "dazzling-gorge-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 188,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "djzh4twt"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-djzh4twt-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_djzh4twt_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "g312el9o",
+    "name": "eternal-breeze-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 193,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "g312el9o"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-g312el9o-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_g312el9o_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "r0gzet8c",
+    "name": "fast-salad-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 196,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "r0gzet8c"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_r0gzet8c_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "rwlxk6d8",
+    "name": "denim-cloud-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 183,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "rwlxk6d8"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_rwlxk6d8_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "y1nabnej",
+    "name": "smart-water-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 186,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "y1nabnej"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_y1nabnej_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zp3f98vs",
+    "name": "youthful-surf-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 195,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zp3f98vs"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zp3f98vs_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zt0gzb3j",
+    "name": "wandering-mountain-898",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 180,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zt0gzb3j"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zt0gzb3j_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "0jpbqqis",
+    "name": "smooth-moon-916",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 145,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "0jpbqqis"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_0jpbqqis_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-0jpbqqis-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "8gxvnyf9",
+    "name": "lyric-breeze-917",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 133,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "8gxvnyf9"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_8gxvnyf9_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-8gxvnyf9-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "9qybuglp",
+    "name": "lunar-tree-924",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 138,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "9qybuglp"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_9qybuglp_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-9qybuglp-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "bppgjlh2",
+    "name": "easy-shape-919",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 135,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "bppgjlh2"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_bppgjlh2_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-bppgjlh2-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "ex46hzhe",
+    "name": "legendary-deluge-923",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 147,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ex46hzhe"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ex46hzhe_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "hvmmfbcj",
+    "name": "glad-surf-919",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 136,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "hvmmfbcj"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-hvmmfbcj-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_hvmmfbcj_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "i024gsha",
+    "name": "hardy-shape-917",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 146,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "i024gsha"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-i024gsha-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_i024gsha_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "j3i7q2c9",
+    "name": "silvery-totem-917",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 149,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "j3i7q2c9"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-j3i7q2c9-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_j3i7q2c9_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ubrekwm7",
+    "name": "dulcet-forest-917",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 143,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ubrekwm7"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ubrekwm7_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "ysnb2j0s",
+    "name": "young-cosmos-921",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 137,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ysnb2j0s"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_ysnb2j0s_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zfpag7ud",
+    "name": "iconic-flower-914",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 139,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zfpag7ud"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zfpag7ud_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "zow9k7iy",
+    "name": "easy-elevator-914",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 142,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "zow9k7iy"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_zow9k7iy_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "6bx13es5",
+    "name": "devout-durian-928",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 144,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "6bx13es5"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_6bx13es5_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-6bx13es5-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "6qg0pyeo",
+    "name": "lively-oath-928",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 140,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "6qg0pyeo"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_6qg0pyeo_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-6qg0pyeo-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "7v7ibvsx",
+    "name": "sunny-jazz-928",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 141,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "7v7ibvsx"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_7v7ibvsx_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-7v7ibvsx-history:v1"
+      }
+    ]
+  },
+  {
+    "id": "lusx1uge",
+    "name": "decent-night-924",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 134,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "lusx1uge"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_lusx1uge_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "wc3dz583",
+    "name": "happy-serenity-927",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 148,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "wc3dz583"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_wc3dz583_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "1hih7m8r",
+    "name": "quiet-dragon-939",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 197,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "1hih7m8r"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_1hih7m8r_results:v0"
+      },
+      {
+        "type": "wandb-history",
+        "name": "run-1hih7m8r-history:v0"
+      }
+    ]
+  },
+  {
+    "id": "ffdd8m3s",
+    "name": "generous-pyramid-940",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 199,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "ffdd8m3s"
+    ],
+    "artifacts": [
+      {
+        "type": "wandb-history",
+        "name": "run-ffdd8m3s-history:v0"
+      },
+      {
+        "type": "results",
+        "name": "run_ffdd8m3s_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "r60eq08t",
+    "name": "solar-microwave-939",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 198,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "r60eq08t"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_r60eq08t_results:v0"
+      }
+    ]
+  },
+  {
+    "id": "u976w9m2",
+    "name": "treasured-capybara-952",
+    "state": "finished",
+    "config": [
+      {
+        "seed": 200,
+        "V_const": 50,
+        "\u03bb_drag": 0,
+        "\u03bb_mass": 1,
+        "alt_const": 2000,
+        "case_name": "case_2_b",
+        "cargo_mass_const": 200,
+        "wing2_lift_fixed": true,
+        "volume_requirements_const": [
+          0.07500000298023224,
+          0.014999999664723871,
+          0.05999999865889549
+        ]
+      },
+      false
+    ],
+    "summary": {},
+    "path": [
+      "taebersold-eth-zurich",
+      "TuRBO-Bayesopt",
+      "u976w9m2"
+    ],
+    "artifacts": [
+      {
+        "type": "results",
+        "name": "run_u976w9m2_results:v0"
+      }
+    ]
+  }
+]
